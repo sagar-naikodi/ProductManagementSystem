@@ -1,5 +1,5 @@
 ### ==============================================================================
-### Product Management System REST API - VS Code REST Client Test Suite
+### Product's REST API - VS Code REST Client Test Suite (Currency: INR ₹)
 ### ==============================================================================
 
 @baseUrl = http://localhost:8080/api/v1/products
@@ -14,7 +14,7 @@ Content-Type: application/json
 {
   "productName": "Wireless Mechanical Keyboard",
   "category": "Electronics",
-  "price": 129.99,
+  "price": 2499.00,
   "quantity": 25
 }
 
@@ -28,7 +28,7 @@ Content-Type: application/json
 {
   "productName": "USB-C Multiport Hub",
   "category": "Electronics",
-  "price": 45.50,
+  "price": 899.00,
   "quantity": 4
 }
 
@@ -42,7 +42,7 @@ Content-Type: application/json
 {
   "productName": "Ergonomic Office Chair",
   "category": "Furniture",
-  "price": 289.00,
+  "price": 7499.00,
   "quantity": 15
 }
 
@@ -65,14 +65,14 @@ Content-Type: application/json
 {
   "productName": "Wireless Mechanical Keyboard (RGB Pro)",
   "category": "Electronics",
-  "price": 149.99,
+  "price": 2799.00,
   "quantity": 30
 }
 
 ### ------------------------------------------------------------------------------
 ### 7. Rep: Price - Query products with price >= minPrice (Expect: 200 OK)
 ### ------------------------------------------------------------------------------
-GET {{baseUrl}}/reports/price?minPrice=50.00
+GET {{baseUrl}}/reports/price?minPrice=1000.00
 
 ### ------------------------------------------------------------------------------
 ### 8. Rep: Category - Query products by category case-insensitive (Expect: 200 OK)

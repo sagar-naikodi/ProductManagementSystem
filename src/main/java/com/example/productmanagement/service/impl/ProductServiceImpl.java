@@ -83,7 +83,7 @@ public class ProductServiceImpl implements ProductService {
     @Override
     public List<ProductDTO> getByMinPrice(BigDecimal minPrice) {
         if (minPrice == null || minPrice.compareTo(BigDecimal.ZERO) < 0) {
-            throw new InvalidProductException("Minimum price must be greater than or equal to 0.00");
+            throw new InvalidProductException("Minimum price must be greater than or equal to ₹0.00");
         }
         return productRepository.findByPriceGreaterThanEqual(minPrice)
                 .stream()
@@ -125,7 +125,7 @@ public class ProductServiceImpl implements ProductService {
             throw new InvalidProductException("Product cannot be null");
         }
         if (productDTO.getPrice() == null || productDTO.getPrice().compareTo(BigDecimal.ZERO) <= 0) {
-            throw new InvalidProductException("Price must be greater than 0.00");
+            throw new InvalidProductException("Price must be greater than ₹0.00");
         }
         if (productDTO.getQuantity() == null || productDTO.getQuantity() < 0) {
             throw new InvalidProductException("Quantity must be greater than or equal to 0");

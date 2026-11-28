@@ -26,7 +26,7 @@ public class ProductDTO {
     private String category;
 
     @NotNull(message = "Price is required")
-    @DecimalMin(value = "0.00", inclusive = false, message = "Price must be greater than 0.00")
+    @DecimalMin(value = "0.00", inclusive = false, message = "Price must be greater than ₹0.00")
     private BigDecimal price;
 
     @NotNull(message = "Quantity is required")

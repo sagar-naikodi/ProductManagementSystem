@@ -1,6 +1,6 @@
-# Product Management System REST API
+# Product's — REST API & Inventory Management
 
-A 4-tier RESTful API built with **Spring Boot 4**, **Java 21**, **Spring Data JPA**, and **MySQL**, adhering to layered architecture principles and clean code practices.
+A 4-tier RESTful API and modern dashboard built with **Spring Boot 4**, **Java 21**, **Spring Data JPA**, and **MySQL**, adhering to layered architecture principles and clean code practices. All prices are in Indian Rupees (₹ INR).
 
 ---
 
